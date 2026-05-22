@@ -1,0 +1,189 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Nuestro Hogar</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body class="landing-visible">
+    <section class="landing-screen" id="landingScreen" aria-labelledby="landingTitle">
+      <div class="landing-door" aria-hidden="true">
+        <div class="door-glow"></div>
+        <div class="door-panel">
+          <span>203</span>
+        </div>
+      </div>
+      <div class="landing-content">
+        <p class="eyebrow">Hay una puerta esperando</p>
+        <h1 id="landingTitle">Quieres entrar al apartamento 203?</h1>
+        <p>
+          Detras de esta puerta hay un mapa pequeno de nuestro hogar: cada
+          espacio guarda una pista, una foto y una parte de lo que estamos
+          construyendo juntos.
+        </p>
+        <p>
+          Si dices que si, la entrada se abre y empieza el primer recuerdo del
+          apartamento 203.
+        </p>
+        <button class="landing-button" id="enterMapButton" type="button">
+          Si, quiero entrar
+        </button>
+      </div>
+    </section>
+
+    <main class="app-shell" id="mapApp">
+      <section class="intro" aria-labelledby="page-title">
+        <p class="eyebrow">Apartamento 203</p>
+        <h1 id="page-title">Nuestro Hogar</h1>
+        <p>
+          Apartamento 203, el lugar donde empezamos a guardar nuestra historia.
+        </p>
+      </section>
+
+      <section class="experience" aria-label="Mapa interactivo del apartamento 203">
+        <div class="map-wrap">
+          <div class="map-frame" id="mapFrame">
+            <svg
+              class="floorplan"
+              viewBox="0 0 1000 720"
+              role="img"
+              aria-label="Plano 2D del apartamento 203 con sala comedor, cocina, baños, estudio y habitaciones"
+            >
+              <defs>
+                <filter id="softShadow" x="-20%" y="-20%" width="140%" height="140%">
+                  <feDropShadow dx="0" dy="18" stdDeviation="18" flood-color="#2b1019" flood-opacity="0.14" />
+                </filter>
+                <linearGradient id="roomGlow" x1="0" x2="1" y1="0" y2="1">
+                  <stop offset="0" stop-color="#fff9fb" />
+                  <stop offset="1" stop-color="#eef7f2" />
+                </linearGradient>
+              </defs>
+
+              <path
+                class="outer-home"
+                filter="url(#softShadow)"
+                d="M96 138 L206 50 L875 92 L920 258 L930 648 L123 650 L118 420 L93 420 Z"
+              />
+
+              <path class="room room-sala" d="M128 350 H530 V575 H660 V650 H123 V420 H128 Z" />
+              <path class="room room-top-left" d="M96 138 L206 50 L410 70 V245 H118 L112 174 Z" />
+              <path class="room room-bath-left" d="M120 245 H430 L450 350 H128 Z" />
+              <path class="room room-bath-top" d="M410 70 H620 V255 H410 Z" />
+              <path class="room room-top-right" d="M620 85 L875 92 L908 260 H650 V255 H620 Z" />
+              <path class="room room-study" d="M650 290 H918 V410 H650 Z" />
+              <path class="room room-bed-right" d="M690 430 H920 V585 H690 Z" />
+              <path class="room room-hall" d="M430 245 H650 V410 H690 V650 H530 V350 H450 Z" />
+
+              <path class="wall" d="M96 138 L206 50 L875 92 L920 258 L930 648 L123 650 L118 420 L93 420 Z" />
+              <path class="wall wall-thin" d="M118 245 H345 M390 245 H430 L450 350 H230 M180 350 H128" />
+              <path class="wall wall-thin" d="M410 70 V150 M410 196 V245" />
+              <path class="wall wall-thin" d="M410 255 H650" />
+              <path class="wall wall-thin" d="M620 85 V255" />
+              <path class="wall wall-thin" d="M650 170 V205 M650 245 V260 H908" />
+              <path class="wall wall-thin" d="M650 290 H918 V410 H650 V372 M650 330 V290" />
+              <path class="wall wall-thin" d="M690 430 H920 V585 H690 V548 M690 500 V430" />
+              <path class="wall wall-thin" d="M530 350 V538 M530 588 V650" />
+              <path class="wall wall-thin" d="M530 575 H660" />
+
+              <path class="door-gap" d="M410 150 V196" />
+              <path class="door-gap" d="M345 245 H390" />
+              <path class="door-gap" d="M180 350 H230" />
+              <path class="door-gap" d="M650 205 V245" />
+              <path class="door-gap" d="M650 330 V372" />
+              <path class="door-gap" d="M690 500 V548" />
+              <path class="door-gap" d="M530 538 V588" />
+              <path class="door-gap" d="M735 650 H815" />
+
+              <path class="door" d="M410 150 Q452 174 410 196" />
+              <path class="door" d="M345 245 Q366 287 390 245" />
+              <path class="door" d="M180 350 Q205 312 230 350" />
+              <path class="door" d="M650 205 Q608 225 650 245" />
+              <path class="door" d="M650 330 Q692 351 650 372" />
+              <path class="door" d="M690 500 Q648 524 690 548" />
+              <path class="door" d="M530 538 Q575 562 530 588" />
+              <path class="door" d="M735 650 Q775 608 815 650" />
+
+              <g class="furniture">
+                <rect x="148" y="105" width="148" height="86" rx="6" />
+                <rect x="142" y="106" width="38" height="84" rx="5" />
+                <rect x="668" y="120" width="148" height="86" rx="6" />
+                <rect x="818" y="125" width="52" height="70" rx="5" />
+                <rect x="760" y="462" width="110" height="82" rx="6" />
+                <rect x="700" y="302" width="58" height="38" rx="4" />
+                <rect x="766" y="302" width="58" height="38" rx="4" />
+                <rect x="166" y="605" width="230" height="36" rx="4" />
+                <rect x="430" y="600" width="52" height="46" rx="4" />
+                <rect x="830" y="604" width="72" height="42" rx="4" />
+                <rect x="516" y="122" width="58" height="48" rx="5" />
+                <circle cx="555" cy="96" r="20" />
+              </g>
+
+              <g class="labels">
+                <text x="166" y="202">
+                  <tspan x="166" dy="0">Nuestra</tspan>
+                  <tspan x="154" dy="30">habitacion</tspan>
+                </text>
+                <text x="185" y="320">Bano</text>
+                <text x="250" y="445">Sala</text>
+                <text x="250" y="514">Comedor</text>
+                <text x="240" y="635">Cocina</text>
+                <text x="520" y="118">Bano</text>
+                <text class="small-label" x="698" y="116">
+                  <tspan x="698" dy="0">Habitacion</tspan>
+                  <tspan x="704" dy="24">de nuestro</tspan>
+                  <tspan x="704" dy="24">futuro hijo</tspan>
+                </text>
+                <text x="758" y="374">Estudio</text>
+                <text x="675" y="492">Habitacion</text>
+              </g>
+            </svg>
+
+            <button class="memory-marker" id="memoryMarker" type="button" aria-label="Abrir recuerdo de la entrada">
+              <span></span>
+            </button>
+
+            <div class="player" id="player" aria-hidden="true">
+              <span class="player-shadow"></span>
+              <img class="player-avatar" src="assets/icono_majo.png" alt="" />
+            </div>
+
+            <div class="joystick" id="joystick" aria-hidden="true">
+              <span class="joystick-knob" id="joystickKnob"></span>
+            </div>
+          </div>
+        </div>
+
+        <aside class="memory-panel" aria-live="polite">
+          <div class="panel-topline">
+            <span class="pulse-dot"></span>
+            <span id="nearbyText">Entrada</span>
+          </div>
+          <h2 id="panelTitle">El comienzo de nuestro 203</h2>
+          <p id="panelCopy">
+            El 22 de mayo de 2026 nos entregaron este lugar: la entrada de
+            una vida que empezamos a construir juntos.
+          </p>
+          <button class="primary-action" id="openMemory" type="button">Abrir recuerdo</button>
+        </aside>
+      </section>
+    </main>
+
+    <div class="dialog-backdrop" id="memoryBackdrop" hidden></div>
+    <div class="memory-dialog" id="memoryDialog" role="dialog" aria-modal="true" aria-labelledby="memoryTitle" hidden>
+      <button class="close-dialog" id="closeMemory" type="button" aria-label="Cerrar recuerdo">×</button>
+      <img src="assets/primer_recuerdo.png" alt="Foto del primer recuerdo en la entrada del apartamento 203" />
+      <div>
+        <p class="dialog-kicker">22 de mayo de 2026</p>
+        <h2 id="memoryTitle">El dia que nos entregaron nuestro hogar</h2>
+        <p>
+          Ese dia la entrada dejo de ser solo una puerta. Se volvio el primer
+          recuerdo del apartamento 203, el inicio de nuestras llaves, nuestros
+          planes y todo lo que vamos a llamar hogar.
+        </p>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>

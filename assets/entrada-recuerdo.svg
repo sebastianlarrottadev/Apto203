@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" role="img" aria-labelledby="title desc">
+  <title id="title">Entrada romantica del apartamento 203</title>
+  <desc id="desc">Una ilustracion calida de una puerta, llaves y flores para representar el primer recuerdo del apartamento.</desc>
+  <defs>
+    <linearGradient id="sky" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0" stop-color="#fff8fb" />
+      <stop offset="0.55" stop-color="#ffe8ec" />
+      <stop offset="1" stop-color="#d9f0e3" />
+    </linearGradient>
+    <linearGradient id="door" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0" stop-color="#3b1b28" />
+      <stop offset="1" stop-color="#7d4050" />
+    </linearGradient>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="28" stdDeviation="28" flood-color="#351723" flood-opacity="0.22" />
+    </filter>
+  </defs>
+  <rect width="1200" height="900" fill="url(#sky)" />
+  <path d="M0 700 C180 640 310 720 480 680 C680 632 800 620 1200 700 V900 H0 Z" fill="#eff8f1" />
+  <path d="M150 757 C315 700 472 713 600 742 C743 775 925 772 1054 732 L1054 900 H150 Z" fill="#f9ccd4" opacity=".75" />
+
+  <g filter="url(#shadow)">
+    <rect x="374" y="145" width="452" height="640" rx="24" fill="#fffafd" />
+    <rect x="430" y="202" width="340" height="583" rx="16" fill="url(#door)" />
+    <rect x="472" y="252" width="256" height="186" rx="10" fill="#633141" opacity=".72" />
+    <rect x="472" y="486" width="256" height="214" rx="10" fill="#2d1520" opacity=".22" />
+    <circle cx="718" cy="477" r="15" fill="#ffc47a" />
+  </g>
+
+  <g fill="none" stroke="#351723" stroke-linecap="round" stroke-width="14" opacity=".8">
+    <path d="M392 782 H808" />
+    <path d="M430 202 V785" opacity=".4" />
+    <path d="M770 202 V785" opacity=".4" />
+  </g>
+
+  <g transform="translate(213 575)">
+    <path d="M90 190 C70 112 94 56 138 18 C181 56 205 112 186 190 Z" fill="#a7d8bf" />
+    <path d="M142 198 C143 129 142 70 138 18" stroke="#24433a" stroke-width="8" stroke-linecap="round" />
+    <circle cx="88" cy="92" r="38" fill="#f56f8d" />
+    <circle cx="152" cy="78" r="44" fill="#ff9d85" />
+    <circle cx="202" cy="116" r="35" fill="#ffc3c8" />
+    <rect x="63" y="178" width="154" height="96" rx="18" fill="#351723" />
+  </g>
+
+  <g transform="translate(805 608)">
+    <circle cx="90" cy="86" r="50" fill="none" stroke="#ffc47a" stroke-width="18" />
+    <path d="M124 122 L214 212" stroke="#ffc47a" stroke-width="18" stroke-linecap="round" />
+    <path d="M180 178 L210 148 M198 196 L228 166" stroke="#ffc47a" stroke-width="14" stroke-linecap="round" />
+    <path d="M52 50 C36 18 74 2 90 30 C106 2 144 18 128 50 C118 72 90 92 90 92 C90 92 62 72 52 50Z" fill="#f56f8d" />
+  </g>
+
+  <g transform="translate(456 58)">
+    <path d="M93 47 C64 -9 0 22 30 80 C49 118 93 148 93 148 C93 148 137 118 156 80 C186 22 122 -9 93 47Z" fill="#f56f8d" opacity=".94" />
+    <path d="M232 80 C216 48 179 66 196 99 C207 120 232 137 232 137 C232 137 257 120 268 99 C285 66 248 48 232 80Z" fill="#a7d8bf" />
+  </g>
+
+  <text x="600" y="842" text-anchor="middle" fill="#351723" font-family="Georgia, 'Times New Roman', serif" font-size="54" font-weight="700">Aqui empieza nuestro 203</text>
+</svg>
